@@ -4,6 +4,7 @@ This is a collecton of all important concepts of python. This repo contains all 
 <ul><li>All Important Python Concepts</li></ul>
 <ul><li>Problems Solved</li></ul>
 <ul><li>Comments Added for better understanding</li></ul>
+<ul><li>Explained difficult concepts</li></ul>
 <h3>Tecnologies Used:</h3>
 <ul><li>Python</li></ul>
 <ul><li>Random module</li></ul>
