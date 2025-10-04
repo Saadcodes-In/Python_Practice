@@ -1,0 +1,6 @@
+file = open("myfile.txt")
+s = file.readline()
+print(s)
+s2 = file.readline()
+print(s2)
+file.close()
